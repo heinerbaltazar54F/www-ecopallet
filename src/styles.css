@@ -1,0 +1,24 @@
+@import "tailwindcss" source("../");
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.ecopallet-site {
+  overflow-x: hidden;
+}
+
+/* Offset scroll targets so fixed header doesn't cover them */
+section[id] {
+  scroll-margin-top: 64px;
+}
+
+code {
+  font-family: Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
